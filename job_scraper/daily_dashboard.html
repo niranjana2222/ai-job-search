@@ -360,14 +360,14 @@
 
 <header class="masthead">
   <span class="eyebrow">Daily Internship Scout &middot; Niranjana Sankar</span>
-  <h1>2026-12-09 <span style="font-size:1rem;color:var(--text-muted);font-weight:400;">&middot; run at ~14:03 UTC</span></h1>
-  <p class="summary-line"><strong>0</strong> new CVs built this run &mdash; the network egress block first seen ~17:15 UTC on 2026-08-12 is <strong>still in effect, now 119 days straight</strong>. Directly re-tested: <code>www.databricks.com</code>, <code>openai.com</code>, <code>www.amazon.jobs</code>, <code>job-boards.greenhouse.io</code>, <code>jobs.ashbyhq.com</code>, and <code>www.workatastartup.com</code> all failed with the same ENOTFOUND/"outside allowed network domains" error; <code>raw.githubusercontent.com</code>, WebSearch, and a direct fetch of <code>www.anthropic.com/careers</code> all worked normally &mdash; same pattern as every day since 2026-08-12: the block looks scoped to job-board/ATS/workday/greenhouse/ashby-style domains, not every external host. No LaTeX distribution check needed this run since nothing was live-verifiable to build. Git was clean at session start, already in sync with <code>origin/master</code> &mdash; no detached-HEAD quirk today. All 20 watchlist companies checked (Anthropic via direct fetch, Databricks/OpenAI/Capital One/NVIDIA via targeted WebSearch with the exact standing clauses reconfirmed, the remaining 16 via 4 batched WebSearch passes): <strong>no new qualifying first-sighting cleared the live-verification bar</strong> &mdash; every company reconfirmed at its prior status, aside from 2 new distinct NVIDIA reqs (Systems Software Engineering Intern; Autonomous Vehicles and Robotics Intern) and a new Microsoft "UX Engineer Intern" (weak SWE fit, front-end-leaning), all added to Flagged rather than treated as alert-worthy new categories. A deep read of all three aggregator READMEs (main SimplifyJobs chars 0&ndash;100K of 781K, Off-Season chars 0&ndash;100K of 1.33M, speedyapply chars 0&ndash;100K of 271K &mdash; all still have large unread remainders, flagged as a recurring gap) surfaced roughly 20 genuinely new distinct leads for Flagged, 2 independently verified-real startups among them (Parspec, The American Housing Corporation &mdash; both confirmed funded/operating via WebSearch), and 11 new exclusions (mostly PhD/Master's-gated reqs at Netflix, Lyft, DoorDash, Waymo, Stripe, Eli Lilly, Bloom Energy, Bristol Myers Squibb x2, Booz Allen, Synopsys Austin, plus ManTech's C++-mandatory req and HeartFlow's advanced-degree-marked req). Nothing cleared the live-verification bar to build a CV this run; a startup-source pass (Work at a Startup) was attempted but blocked, same as every recent run.</p>
+  <h1>2026-12-10 <span style="font-size:1rem;color:var(--text-muted);font-weight:400;">&middot; run at ~14:03 UTC</span></h1>
+  <p class="summary-line"><strong>0</strong> new CVs built this run &mdash; the network egress block first seen ~17:15 UTC on 2026-08-12 is <strong>still in effect, now 120 days straight</strong>. Directly re-tested: <code>www.databricks.com</code>, <code>job-boards.greenhouse.io</code>, and <code>www.workatastartup.com</code> all failed with the same ENOTFOUND/"outside allowed network domains" error; <code>raw.githubusercontent.com</code>, WebSearch, and a direct fetch of <code>www.anthropic.com/careers</code> all worked normally &mdash; same pattern as every day since 2026-08-12. <strong>Git quirk found and fixed this run:</strong> the session's local <code>master</code> branch ref had not advanced past the 2026-12-08 commit, leaving HEAD detached one commit ahead at yesterday's (2026-12-09) commit; <code>origin/master</code> already had that commit (it had in fact pushed successfully yesterday), so this was a local-ref-only quirk &mdash; fast-forwarded local <code>master</code> to match, no history lost, no force-push needed. All 20 watchlist companies checked this run via direct WebSearch/WebFetch (not just carried forward): <strong>no new qualifying first-sighting cleared the live-verification bar</strong> &mdash; every company reconfirmed at its prior status. <strong>One correction from a fresh aggregator read:</strong> NVIDIA's "Agentic AI Engineer Intern - Summer 2027" req, previously carried in Flagged with "no degree marker shown," now displays an explicit advanced-degree (&#127891;) marker in today's SimplifyJobs README &mdash; moved to Exclusions (see correction note there). Two further new NVIDIA reqs found the same way (Deep Learning Software Engineer Intern, Toronto/Canada &mdash; non-US; AI and Quant DevTech Engineering Intern &#127891; &mdash; degree-gated) are also excluded. A read of all three aggregator READMEs (first 100K characters each; large remainders still unread, a recurring gap) surfaced 14 new distinct US-based leads for Flagged and 2 new exclusions (Samsung Research America's Memory and Personalization req &#127891;, and Helcim's Calgary-only posting, non-US). Nothing cleared the live-verification bar to build a CV this run; <code>workatastartup.com</code> was tried again and failed the same way.</p>
   <div class="stat-row">
     <span class="stat-pill bad">0 CVs drafted &mdash; nothing new to verify</span>
-    <span class="stat-pill bad">119 days straight egress-blocked for job-board/ATS/career-page domains</span>
-    <span class="stat-pill warn">20/20 watchlist checked &mdash; no new qualifying first-sighting; 2 new NVIDIA reqs + 1 new Microsoft req noted</span>
-    <span class="stat-pill warn">~20 new leads flagged (2 startups verified real), 11 new exclusions</span>
-    <span class="stat-pill good">Git: clean, in sync with origin, no action needed</span>
+    <span class="stat-pill bad">120 days straight egress-blocked for job-board/ATS/career-page domains</span>
+    <span class="stat-pill warn">20/20 watchlist checked &mdash; no new qualifying first-sighting; NVIDIA correction (degree marker found, moved to Exclusions)</span>
+    <span class="stat-pill warn">14 new leads flagged, 2 new exclusions</span>
+    <span class="stat-pill good">Git: detached-HEAD/stale-ref quirk found and fixed, back in sync with origin</span>
   </div>
 </header>
 
@@ -384,58 +384,58 @@
   <h2>Watchlist Alert</h2>
   <div class="caveat">
     <strong>Checked all 20 watchlist companies today &mdash; no qualifying new Fall 2026/Summer 2027 SWE/ML posting
-    cleared the live-verification bar.</strong> Every company reconfirmed at its prior status. Anthropic reconfirmed
-    directly: <code>www.anthropic.com/careers</code> loaded successfully this run (unlike every ATS domain tried) and
-    its FAQ still states "we don't currently offer internships." OpenAI's own domain was unreachable again this run;
-    a targeted WebSearch found no confirmed Summer 2027 SWE internship posting &mdash; the standing full-time
-    "(2027)" req and the already-closed Fall 2026 co-op remain the only Applied Emerging Talent listings, with an
-    Extern guide projecting Summer 2027 postings to open roughly September&ndash;November 2026 (a window already
-    passed without a confirmed sighting). Databricks reconfirmed via WebSearch: the standing Winter-2027-only US
-    Software Engineering Intern req, EU "2027 Start" variants (Berlin/London/Amsterdam/Belgrade), and the
-    wrong-field Summer 2027 Product Management Intern are still the only intern-relevant postings there &mdash;
-    still no general Summer 2027 US SWE/ML Intern title. Capital One's Aug-2028 grad-cutoff exclusion reconfirmed
-    again with the exact clause text ("Currently pursuing a Bachelor's degree or higher, expected graduation by
-    August 2028 or earlier"). NVIDIA's standing reqs reconfirmed present, plus 2 new distinct reqs found via
-    WebSearch (Systems Software Engineering Intern; Autonomous Vehicles and Robotics Intern, both Summer 2027,
-    Santa Clara) &mdash; added to Flagged, not alert-worthy new categories. Microsoft's standing CoreAI req
-    reconfirmed, plus a new "UX Engineer Intern" (Redmond) found &mdash; front-end-leaning, weak SWE/ML fit, noted
-    in Flagged rather than built up as an alert. Full detail in the Watchlist table below.
+    cleared the live-verification bar.</strong> Every company reconfirmed at its prior status via fresh WebSearch
+    (not carried forward unchecked). Anthropic reconfirmed directly: <code>www.anthropic.com/careers</code> loaded
+    successfully again this run and its FAQ still states "we don't currently offer internships." OpenAI's own domain
+    was unreachable again; WebSearch found no confirmed Summer 2027 SWE internship posting &mdash; still only the
+    standing full-time "(2027)" req and the already-closed Fall 2026 co-op. Databricks reconfirmed via WebSearch: the
+    standing Winter-2027-only US Software Engineering Intern req, EU "2027 Start" variants
+    (Berlin/London/Amsterdam/Belgrade), and the wrong-field Summer 2027 Product Management Intern are still the only
+    intern-relevant postings there. Capital One's Aug-2028 grad-cutoff exclusion reconfirmed again with the exact
+    clause text. Google, Apple, Meta, Bloomberg, LinkedIn, Citadel, Uber, TikTok/ByteDance, Infosys, Adobe,
+    Salesforce, Oracle, and Pinterest all reconfirmed at prior status via fresh WebSearch today &mdash; no new
+    qualifying postings. <strong>Correction, not an alert:</strong> a fresh aggregator read today shows NVIDIA's
+    "Agentic AI Engineer Intern - Summer 2027" req now carrying an explicit advanced-degree (&#127891;) marker;
+    this req had been sitting in Flagged since an earlier run with "no degree marker shown" &mdash; it is being
+    moved to Exclusions this run (see Exclusions table). Microsoft's standing CoreAI and UX Engineer Intern reqs
+    both reconfirmed present, no new Microsoft req found today. Full detail in the Watchlist table below.
   </div>
 </section>
 
 <section class="block">
   <h2>Watchlist &mdash; Priority Companies</h2>
   <div class="caveat">
-    <strong>20 of 20 checked this run (2026-12-09)</strong> &mdash; all reconfirmed at prior status, aside from 2 new
-    NVIDIA reqs and 1 new Microsoft req (both weak/no alert). All 20 checked via batched/targeted WebSearch; Anthropic
-    additionally checked via direct WebFetch of <code>www.anthropic.com/careers</code> (succeeded). Direct WebFetch of
-    <code>www.databricks.com</code>, <code>openai.com</code>, and <code>www.amazon.jobs</code> all failed the same
-    domain-allowlist error as every day since 2026-08-12.
+    <strong>20 of 20 checked this run (2026-12-10)</strong> &mdash; all reconfirmed at prior status. All 20 checked
+    via fresh, targeted/batched WebSearch this run (Amazon/Google/Apple/Meta/Microsoft via aggregator README read;
+    Bloomberg/LinkedIn/Citadel/Uber as one batch; TikTok/Infosys and Adobe/Salesforce/Oracle/Pinterest as two more
+    batches; Databricks, OpenAI, and Capital One individually); Anthropic additionally checked via direct WebFetch of
+    <code>www.anthropic.com/careers</code> (succeeded). Direct WebFetch of <code>www.databricks.com</code> and
+    <code>job-boards.greenhouse.io</code> failed the same domain-allowlist error as every day since 2026-08-12.
   </div>
   <div class="excl-table">
     <table>
       <thead><tr><th>Company</th><th>Status</th><th class="reason">Detail</th></tr></thead>
       <tbody>
-        <tr><td>Amazon</td><td>No change</td><td class="reason">Standing job 10552937 (Summer 2027, grad window Oct 2027&ndash;Sep 2029) reconfirmed; no new Amazon posting surfaced in today's WebSearch pass. amazon.jobs unreachable, not live-verified.</td></tr>
-        <tr><td>Google</td><td>No change</td><td class="reason">Same two reqs (100648618540573382, 120997883141857990) reconfirmed via WebSearch, one dated Jul 21 2026. google.com unreachable, not live-verified.</td></tr>
-        <tr><td>Apple</td><td>No change</td><td class="reason">No confirmed US-specific Summer 2027 SWE req found this pass either; still genuinely unresolved (Dublin Ireland exclusion stays separate, see Exclusions).</td></tr>
-        <tr><td>Meta</td><td>No change</td><td class="reason">Standing non-PhD Software Engineer Intern cluster reconfirmed; no new Meta posting surfaced today.</td></tr>
-        <tr><td>Microsoft</td><td>No change on CoreAI; 1 new req noted</td><td class="reason">Standing CoreAI Software Engineer Intern (Redmond, Summer 2027) reconfirmed. New today: "UX Engineer Intern" (Redmond) found via aggregator read &mdash; front-end-leaning, weak SWE/ML fit, added to Flagged bulk note rather than a full row.</td></tr>
-        <tr><td>Bloomberg</td><td>No change</td><td class="reason">No official US 2027 SWE posting found again this run; likely closed per recurring guide pattern.</td></tr>
-        <tr><td>LinkedIn</td><td>No change</td><td class="reason">No new LinkedIn posting surfaced via WebSearch today; standing Undergraduate/First Play tracks and Master's/PhD-gated AI/ML Engineer Intern reqs unchanged. linkedin.com unreachable, none live-verified.</td></tr>
-        <tr><td>TikTok/ByteDance</td><td>No change</td><td class="reason">Same large cluster reconfirmed via today's research pass (Search, Social-Friending, Developer Platform teams, San Jose/Seattle), nothing distinguishably new.</td></tr>
-        <tr><td>Infosys</td><td>No change &mdash; still closed</td><td class="reason">No fresh/rolling US req found this pass. Stays in Flagged.</td></tr>
-        <tr><td>Citadel</td><td>No change</td><td class="reason">Same recurring Houston/Miami Software Engineer Intern posting reconfirmed via WebSearch, year-label still ambiguous.</td></tr>
-        <tr><td>Uber</td><td>No change</td><td class="reason">No new Uber posting surfaced via WebSearch today; main US req still looks closed, Uber Freight's Chicago req (already flagged) unchanged.</td></tr>
-        <tr><td>Adobe</td><td>No change</td><td class="reason">Same 2027 "AI &amp; Architecture" (San Jose, $38&ndash;51/hr) and "Machine Learning Engineer Intern" (Seattle, $45&ndash;55/hr, deadline Jun 11 2027) reqs reconfirmed via WebSearch. adobe.wd5.myworkdayjobs.com still unreachable.</td></tr>
-        <tr><td>Salesforce</td><td>No change</td><td class="reason">Standing AI Labs Summer Internship (posted Oct 31 2026, $53&ndash;57/hr + equity, 12-week + 24-month rotational fellowship) and the 2 generic SWE Intern reqs reconfirmed. salesforce.wd12.myworkdayjobs.com still unreachable, not live-verified.</td></tr>
-        <tr><td>Oracle</td><td>No change</td><td class="reason">No confirmed Summer 2027 SWE-specific US req found again this run.</td></tr>
-        <tr><td>Pinterest</td><td>No change</td><td class="reason">No new Pinterest posting surfaced via WebSearch today; standing SF/Remote-in-USA SWE Intern 2027 lead and PhD/Master's-gated exclusions unchanged.</td></tr>
+        <tr><td>Amazon</td><td>No change</td><td class="reason">Standing job 10552937 (Summer 2027, grad window Oct 2027&ndash;Sep 2029) reconfirmed via README read; no new Amazon posting surfaced. amazon.jobs unreachable, not live-verified.</td></tr>
+        <tr><td>Google</td><td>No change</td><td class="reason">Same req cluster (100648618540573382 BS req reconfirmed via WebSearch, application window stated as open until Sep 25 2026 on one mirror). google.com unreachable, not live-verified.</td></tr>
+        <tr><td>Apple</td><td>No change</td><td class="reason">Still genuinely unresolved whether a US-specific Summer 2027 SWE req exists &mdash; one guide says postings open Aug&ndash;Oct 2026, another says none of Apple's current 25 titles is labeled Summer 2027 yet. Dublin Ireland exclusion stays separate (see Exclusions).</td></tr>
+        <tr><td>Meta</td><td>No change</td><td class="reason">Standing non-PhD Software Engineer Intern/Co-op cluster (Menlo Park/Bellevue/Seattle/NYC) reconfirmed via WebSearch; no new Meta posting surfaced.</td></tr>
+        <tr><td>Microsoft</td><td>No change</td><td class="reason">Standing CoreAI Software Engineer Intern (Redmond, Summer 2027) and UX Engineer Intern (Redmond, weak SWE/ML fit) both reconfirmed present via today's aggregator read. No new Microsoft req found.</td></tr>
+        <tr><td>Bloomberg</td><td>No change</td><td class="reason">WebSearch today (Extern guide) says Bloomberg SWE roles are typically filled by Thanksgiving &mdash; still no official open US 2027 SWE posting found.</td></tr>
+        <tr><td>LinkedIn</td><td>No change</td><td class="reason">Same Software Engineer Intern - First Play (Summer 2027, Mountain View) lead reconfirmed via WebSearch; standing Master's/PhD-gated AI/ML Engineer Intern reqs unchanged. linkedin.com unreachable, none live-verified.</td></tr>
+        <tr><td>TikTok/ByteDance</td><td>No change</td><td class="reason">Same large cluster reconfirmed via WebSearch today (Global Traffic Architecture, AI Platform, Developer Platform, Foundation Platform, E-commerce Search, Distributed NoSQL teams, San Jose/Seattle), nothing distinguishably new.</td></tr>
+        <tr><td>Infosys</td><td>No change &mdash; still closed</td><td class="reason">WebSearch today found no results at all mentioning Infosys InStep alongside current postings. Stays in Flagged with its already-noted expired recruitment window.</td></tr>
+        <tr><td>Citadel</td><td>No change</td><td class="reason">Same recurring Houston/Miami Software Engineer Intern posting reconfirmed via WebSearch, year-label still ambiguous per a Simplify guide.</td></tr>
+        <tr><td>Uber</td><td>No change</td><td class="reason">An Extern guide reconfirmed via WebSearch today that Uber's 2027 SWE posting went up Oct 20 2026 and was already gone by Nov 1 &mdash; main US req stays closed; Uber Freight's Chicago req (already flagged) unchanged.</td></tr>
+        <tr><td>Adobe</td><td>No change</td><td class="reason">Same 2027 "AI &amp; Architecture" (San Jose, $38&ndash;51/hr) and Machine Learning Engineer Intern reqs reconfirmed via WebSearch today. adobe.wd5.myworkdayjobs.com still unreachable.</td></tr>
+        <tr><td>Salesforce</td><td>No change</td><td class="reason">Standing AI Labs Summer Internship/Futureforce Tech Accelerator and generic SWE Intern reqs reconfirmed via WebSearch today ($43&ndash;52/hr). salesforce.wd12.myworkdayjobs.com still unreachable, not live-verified.</td></tr>
+        <tr><td>Oracle</td><td>No change</td><td class="reason">No confirmed Summer 2027 SWE-specific US req found again this run (WebSearch today returned zero Oracle results for this query).</td></tr>
+        <tr><td>Pinterest</td><td>No change</td><td class="reason">Standing "Software Engineer Intern 2027 (USA)" req reconfirmed via WebSearch today, graduate-by-June-2029 requirement noted (compatible); PhD/Master's-gated exclusions unchanged.</td></tr>
         <tr><td>Capital One</td><td>No change &mdash; excluded</td><td class="reason">Technology Internship Program exclusion reconfirmed again with the exact clause: "Currently pursuing a Bachelor's degree or higher, expected graduation by August 2028 or earlier."</td></tr>
-        <tr><td>NVIDIA</td><td>No change on standing reqs; 2 new reqs noted</td><td class="reason">Standing reqs (Agentic AI Engineer Intern, Software Engineering Intern Summer 2027, Finance/Simulation/Accounting AI reqs, etc.) reconfirmed present via WebSearch. New today: Systems Software Engineering Intern and Autonomous Vehicles and Robotics Intern (both Summer 2027, Santa Clara) &mdash; added to Flagged. nvidia.wd5.myworkdayjobs.com still unreachable, none live-verified.</td></tr>
-        <tr><td>Anthropic</td><td>No change</td><td class="reason"><code>www.anthropic.com/careers</code> loaded directly this run &mdash; FAQ still states "we don't currently offer internships." Only the Fellows Program exists (paid, full-time 4-month research residency, not a standard SWE/ML internship).</td></tr>
-        <tr><td>OpenAI</td><td>No change</td><td class="reason">openai.com unreachable this run. Targeted WebSearch found no confirmed Summer 2027 SWE internship posting &mdash; only the standing full-time "(2027)" req and the already-closed Fall 2026 co-op; an Extern guide's projected Sep&ndash;Nov 2026 posting window has passed with nothing found.</td></tr>
-        <tr><td>Databricks</td><td>No change</td><td class="reason">Standing Winter-2027-only US SWE Intern req, EU "2027 Start" variants (Berlin/London/Amsterdam/Belgrade), and the wrong-field Summer 2027 Product Management Intern reconfirmed via WebSearch as the only intern-relevant postings &mdash; still no general Summer 2027 US SWE/ML Intern title. www.databricks.com unreachable, not live-verified.</td></tr>
+        <tr><td>NVIDIA</td><td>Correction &mdash; 1 req moved to Exclusions</td><td class="reason">Today's SimplifyJobs README read shows the "Agentic AI Engineer Intern - Summer 2027" req (Canada; Santa Clara, CA; United States) now carrying an explicit advanced-degree (&#127891;) marker &mdash; this req had been sitting in Flagged since an earlier run with "no degree marker shown"; moved to Exclusions this run (see Exclusions table for the correction note). Two more NVIDIA reqs found the same way: Deep Learning Software Engineer Intern (Toronto/Canada/Remote-in-Canada &mdash; excluded, non-US) and AI and Quant DevTech Engineering Intern &#127891; (excluded, degree-gated). Other standing NVIDIA reqs (Finance/Simulation/Accounting AI, Systems SWE Intern, AV &amp; Robotics Intern) unchanged in Flagged. nvidia.wd5.myworkdayjobs.com still unreachable, none live-verified.</td></tr>
+        <tr><td>Anthropic</td><td>No change</td><td class="reason"><code>www.anthropic.com/careers</code> loaded directly again this run &mdash; FAQ still states "we don't currently offer internships." Only the Fellows Program exists (paid, full-time 4-month research residency, not a standard SWE/ML internship; next cohort rolling applications for a January 2027 start).</td></tr>
+        <tr><td>OpenAI</td><td>No change</td><td class="reason">openai.com unreachable this run. WebSearch today found no confirmed Summer 2027 SWE internship posting &mdash; only the standing full-time "Software Engineer, Applied Emerging Talent (2027)" req (appears to be entry-level full-time per one mirror, not an internship) and the already-closed Fall 2026 co-op.</td></tr>
+        <tr><td>Databricks</td><td>No change</td><td class="reason">Standing Winter-2027-only US SWE Intern req, EU "2027 Start" variants (Berlin/London/Amsterdam/Belgrade), and the wrong-field Summer 2027 Product Management Intern reconfirmed via WebSearch today as the only intern-relevant postings &mdash; still no general Summer 2027 US SWE/ML Intern title. www.databricks.com unreachable, not live-verified.</td></tr>
       </tbody>
     </table>
   </div>
@@ -446,30 +446,46 @@
   <div class="caveat">
     <strong>None built this run.</strong> Per this task's verification rule, a posting only gets built into a CV
     after a fresh, live fetch of the actual posting page confirms it's real, US-based, and term-specific. This run
-    tried a wide set of ATS/job-board domains (databricks.com, openai.com, amazon.jobs, job-boards.greenhouse.io,
-    jobs.ashbyhq.com, workatastartup.com) and every one of them failed the same ENOTFOUND way as every day since
-    2026-08-12 &mdash; only <code>raw.githubusercontent.com</code>, WebSearch, and <code>anthropic.com</code>
-    resolved. So nothing clears the bar to build this run, even though ~20 new leads surfaced (see Flagged below).
+    tried databricks.com, job-boards.greenhouse.io, and workatastartup.com directly and every one failed the same
+    ENOTFOUND way as every day since 2026-08-12 &mdash; only <code>raw.githubusercontent.com</code>, WebSearch, and
+    <code>anthropic.com</code> resolved. So nothing clears the bar to build this run, even though 14 new leads
+    surfaced (see Flagged below).
   </div>
 </section>
 
 <section class="block">
   <h2>Flagged but not built (uncertain &mdash; worth checking yourself)</h2>
   <div class="caveat" style="border-left:3px solid var(--warn);">
-    ~20 new distinct leads today, found via a deeper read of all three aggregator READMEs (see rows below): Mercury,
-    Smartsheet (5 reqs), Viavi Solutions, The American Housing Corporation, Marmon Holdings, GEICO, Proofpoint (3
-    reqs), Cooper Standard, Leidos, Parspec, UCAR, S&amp;P Global/Kensho, KLA (2nd distinct req), Intuitive (3rd
-    distinct req), Keysight (distinct req), Woven by Toyota, Symbotic, Northrop Grumman, AeroVironment, XPENG, plus
-    NVIDIA's 2 new reqs from today's watchlist pass. Two of the new startup leads (Parspec, The American Housing
-    Corporation) were independently verified as real, funded, operating companies via WebSearch (Parspec: $31.5M
-    total raised, Series A Jul 2025; American Housing Corp: Austin-based prefab housing manufacturer, active
-    hiring). Everything else carried forward from 2026-12-08, unchanged, none live-verifiable yet (ATS/career-page
-    domains all still blocked).
+    14 new distinct US-based leads today, found via a first-100K-characters read of all three aggregator READMEs
+    (see rows below): Forward Networks, Goaly, Lucid Motors (4th distinct req), Roche, SambaNova Systems (4th
+    distinct req), UntilLabs, Aireon, ICONIQ Capital, Iridium Satellite Communications, Redapt, Samsung AI Research
+    Center (distinct entity from the excluded Samsung Research America reqs), Caterpillar, Motorola Solutions, and
+    Smith+Nephew. Most other companies seen in today's README passes (Mercury, Smartsheet, Starfish Space, Moloco,
+    Podium Automation, Stand Insurance, Atoms, Illumio, Texas Capital Bank, Truveta, Kira Learning, Apache
+    Industrial, Carnegie Mellon, Sun Life, Resonetics, Rokt, Flagship Pioneering) were already carried in this
+    dashboard from prior runs &mdash; not re-added as new. None of today's new leads are independently
+    startup-verified yet (Goaly, in particular, is a small/thin-detail company name not yet cross-checked);
+    everything else carried forward unchanged, none live-verifiable yet (ATS/career-page domains all still
+    blocked).
   </div>
   <div class="excl-table">
     <table>
       <thead><tr><th>Company</th><th>Role</th><th class="reason">Notes</th></tr></thead>
       <tbody>
+        <tr><td style="font-weight:600;">Forward Networks</td><td>AI Engineering Intern (Santa Clara, CA)</td><td class="reason">New today via SimplifyJobs README read (posted 0d). No degree marker or term shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Goaly</td><td>Applied AI Engineer Intern (Palo Alto, CA)</td><td class="reason">New today via SimplifyJobs README read (posted 1d). <strong>Startup-verification note:</strong> small/early-stage company name, not independently cross-checked for funding/operating status this run &mdash; worth a closer look before building. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Lucid Motors</td><td>IT AI Engineering Intern (Newark, CA)</td><td class="reason">New today via SimplifyJobs README read &mdash; a 4th distinct Lucid Motors req alongside the standing AI/ML Intern - Vehicle Infotainment, AI &amp; Data Intern - Applied AI/ML (both Flagged), and the excluded ADAS Platform Tools Intern (&#127891; marker). No degree marker shown on this one. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Roche</td><td>RDS Sequencing Network Intern - Sequencing Software (Santa Clara, CA)</td><td class="reason">New today via SimplifyJobs README read (posted 1d). No degree marker or term shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">SambaNova Systems</td><td>Runtime Engineer Intern (Austin, TX / San Jose, CA)</td><td class="reason">New today via SimplifyJobs README read (posted 15d) &mdash; a 4th distinct SambaNova req alongside the standing ML Infrastructure Engineer Intern, Machine Learning Engineer Intern, and AI Performance Engineer Intern (all Austin TX, already Flagged). No degree marker shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">UntilLabs</td><td>Robotics &amp; Software Intern (United States, Winter 2027 / Spring 2027)</td><td class="reason">New today via Off-Season README read. Thin on detail (no city given, no degree marker). Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Aireon</td><td>Data Engineering Intern (Chandler, AZ, Summer 2027)</td><td class="reason">New today via speedyapply README read (posted 0d). Satellite/aviation-data company; data-engineering fit is SWE-adjacent rather than core SWE/ML. No degree marker shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">ICONIQ Capital</td><td>AI Summer 2027 Intern (New York, NY)</td><td class="reason">New today via speedyapply README read (posted 0d). VC/investment firm; thin on detail for a technical-fit assessment. No degree marker shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Iridium Satellite Communications</td><td>Data Engineering Intern (Chandler, AZ)</td><td class="reason">New today via speedyapply README read (posted 0d) &mdash; same location as Aireon's req, possibly a related satellite-industry cluster. No degree marker shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Redapt</td><td>AI Intern (Las Vegas, NV)</td><td class="reason">New today via speedyapply README read (posted 0d). Thin on detail, company not independently verified. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Samsung AI Research Center</td><td>Summer 2027 Intern, Wireless &amp; AI (Plano, TX)</td><td class="reason">New today via speedyapply README read (posted 0d). <strong>Distinct entity</strong> from "Samsung Research America," whose Digital Health Algorithms req is permanently excluded (PhD-only) and whose Memory and Personalization req is newly excluded this run (see Exclusions) &mdash; Samsung AI Research Center is a separate research org. No degree marker shown on this req. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Caterpillar</td><td>Summer Corporate Intern, Autonomy &amp; Intelligent Systems (Irving, TX)</td><td class="reason">New today via speedyapply README read (posted 1d). Good thematic fit given her autonomy/VLA research background. No degree marker shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Motorola Solutions</td><td>Edge AI Engineering Intern (Plantation, FL)</td><td class="reason">New today via speedyapply README read (posted 1d). No degree marker shown. Not live-verified.</td></tr>
+        <tr><td style="font-weight:600;">Smith+Nephew</td><td>AI Engineer R&amp;D Intern (Andover, MA)</td><td class="reason">New today via speedyapply README read (posted 1d). Medical-device R&amp;D, reasonable technical fit. No degree marker shown. Not live-verified.</td></tr>
         <tr><td style="font-weight:600;">Mercury</td><td>Software Engineer Intern (SF, NYC)</td><td class="reason">New today via SimplifyJobs README read. Fintech banking-infrastructure startup, well-established (not early-stage). No degree marker or term shown. Not live-verified (job-boards.greenhouse.io unreachable).</td></tr>
         <tr><td style="font-weight:600;">Smartsheet</td><td>5 distinct Software Engineer Intern reqs: Knowledge Graph, Vsactual, Find, Table, and Subscriptions teams (all Bellevue, WA)</td><td class="reason">New today via SimplifyJobs README read. Generic SWE titles, no degree marker or term shown. Not live-verified.</td></tr>
         <tr><td style="font-weight:600;">Viavi Solutions</td><td>Software Engineer Intern (Indianapolis, IN)</td><td class="reason">New today via SimplifyJobs README read. No degree marker or term shown. Not live-verified.</td></tr>
@@ -511,7 +527,6 @@
         <tr><td style="font-weight:600;">Oscar Health</td><td>Software Engineer Intern (NYC, Winter 2027, Spring 2028, Summer 2028, Winter 2028)</td><td class="reason">Carried forward, corroborated by the aggregator itself. Still not independently live-verified on Oscar's own site.</td></tr>
         <tr><td style="font-weight:600;">Firefly Aerospace</td><td>Internship - Software Engineering (Leander/Cedar Park, TX &mdash; year-round rolling posting)</td><td class="reason">Carried forward. A "year-round" opportunity at the Hive facility rather than fixed to one term. Defense/launch-vehicle company, good ITAR-eligible fit (flight/ground software, GNC support). Listings describe the role as in-person; <strong>the full-time/on-site scheduling-conflict caveat applies regardless of which specific term she'd start in</strong>. Both undergrads and recent grads stated as eligible, no PhD gate found. Not live-verified.</td></tr>
         <tr><td style="font-weight:600;">Uber Freight</td><td>Software Engineer Intern - Summer 2027 (Chicago, IL, hybrid)</td><td class="reason">Carried forward, posted 2026-12-01. Jun 14&ndash;Aug 20 2027, works on applications/distributed systems/real-time models for the logistics marketplace. Explicitly no immigration sponsorship or transfer available (not a concern for her as a U.S. Person). Distinct from Uber's own main Summer 2027 SWE req, which continues to look closed. No degree marker shown. Not live-verified.</td></tr>
-        <tr><td style="font-weight:600;">NVIDIA</td><td>Agentic AI Engineer Intern - Summer 2027 (Santa Clara, CA; Canada; US, req JR2028524)</td><td class="reason">Carried forward, distinct from the 4 standing NVIDIA reqs already in Flagged. No degree marker shown. Not live-verified.</td></tr>
         <tr><td style="font-weight:600;">Amazon</td><td>7 distinct "Software Engineer Intern" reqs, <strong>Winter 2027</strong> (San Francisco, job IDs 10621262&ndash;10621267, 10619681)</td><td class="reason">Carried forward. <strong>Scheduling-conflict note:</strong> a Winter-term internship would overlap her spring semester at Berkeley. No degree marker shown. Not live-verified.</td></tr>
         <tr><td style="font-weight:600;">LinkedIn</td><td>Software Engineer Intern, Undergraduate - Summer 2027; Software Engineer Intern (First Play) - Summer 2027 (both Mountain View)</td><td class="reason">Carried forward, both explicitly undergrad-track titles (grad-date requirement of Dec 2027 or later, compatible with her May 2029 grad) &mdash; NOT PhD/Master's-gated, unlike the 3 ambiguous "AI/ML Engineer Intern" titles already in Flagged. Not live-verified.</td></tr>
         <tr><td style="font-weight:600;">Salesforce</td><td>AI Labs Summer Internship, Emerging Talent (San Francisco)</td><td class="reason">Carried forward, distinct from the standing "AI Research Incubator" (JR365111-1) and "AI Research" (Palo Alto) reqs. No degree marker shown. Not live-verified.</td></tr>
@@ -653,12 +668,16 @@
       <table>
         <thead><tr><th>Company</th><th>Role</th><th class="reason">Reason</th></tr></thead>
         <tbody>
-          <tr><td colspan="3" class="reason" style="font-style:italic;">11 new exclusions today, all found via the
-          aggregator README reads: ManTech (C++ mandatory, no alternative), HeartFlow (advanced-degree marker), Booz
-          Allen (PhD marker), Bristol Myers Squibb x2 (PhD markers), Synopsys Austin (advanced-degree marker),
-          Netflix x2, Lyft, DoorDash x2 (all Master's/PhD-gated), Waymo Planner Technology MLE (MS/PhD-gated),
-          Stripe Master's MLE Intern, Eli Lilly (PhD-gated), Bloom Energy (MS/PhD-gated). Everything else carried
-          forward unchanged.</td></tr>
+          <tr><td colspan="3" class="reason" style="font-style:italic;">4 new exclusions today: 1 correction (NVIDIA
+          Agentic AI Engineer Intern, previously in Flagged with "no degree marker shown," now confirmed
+          degree-gated), 2 freshly-found NVIDIA reqs (non-US location; degree-gated), and Samsung Research America's
+          Memory and Personalization req (degree-gated), plus Helcim (non-US). Everything else carried forward
+          unchanged.</td></tr>
+          <tr><td>NVIDIA</td><td>Agentic AI Engineer Intern - Summer 2027 (Canada; Santa Clara, CA; United States)</td><td class="reason"><strong>Correction:</strong> this req was carried in Flagged since an earlier run with "no degree marker shown." Today's fresh SimplifyJobs README read shows it now carrying an explicit advanced-degree (&#127891;) marker &mdash; moving to Exclusions. (Possible the marker was always there and was missed in an earlier read, or the req was updated; either way, excluding now on current evidence.)</td></tr>
+          <tr><td>NVIDIA</td><td>Deep Learning Software Engineer Intern (Toronto, ON; Canada; Remote in Canada)</td><td class="reason">New today via SimplifyJobs README read. Non-US location &mdash; excluded.</td></tr>
+          <tr><td>NVIDIA</td><td>AI and Quant DevTech Engineering Intern (Canada; Santa Clara, CA; United States)</td><td class="reason">New today via SimplifyJobs README read. Carries the advanced-degree (&#127891;) marker &mdash; excluded.</td></tr>
+          <tr><td>Samsung Research America</td><td>2027 Spring/Summer Intern, Memory and Personalization (Mountain View, CA)</td><td class="reason">New today via SimplifyJobs README read. Carries the advanced-degree (&#127891;) marker &mdash; excluded. Distinct from the already-flagged (non-excluded) Computer Vision Intern req and the permanently-excluded PhD-only Digital Health Algorithms req, both at the same company.</td></tr>
+          <tr><td>Helcim</td><td>Software Intern (Calgary, AB, Canada)</td><td class="reason">New today via SimplifyJobs README read. Non-US location &mdash; excluded.</td></tr>
           <tr><td>ManTech</td><td>C++ Developer Intern (Lexington Park, MD)</td><td class="reason">New today via SimplifyJobs README read. Title itself requires C++, no Python/Java alternative stated &mdash; excluded per this task's eligibility discipline.</td></tr>
           <tr><td>HeartFlow</td><td>Software Development Intern - Reporting and Visualization (SF)</td><td class="reason">New today via SimplifyJobs README read. Carries an advanced-degree marker &mdash; excluded.</td></tr>
           <tr><td>Booz Allen</td><td>Quantum Computing Research Intern (Washington, DC)</td><td class="reason">New today via SimplifyJobs README read. Carries the 🎓 PhD marker &mdash; excluded.</td></tr>
@@ -713,35 +732,59 @@
   <div class="git-status ok">
     <span class="dot"></span>
     No new CVs/cover letters built this run (nothing live-verified; job_scraper/*.md, cv/main_*.tex,
-    cover_letters/*.tex stay gitignored as personal data regardless). <code>master</code> was clean and already in
-    sync with <code>origin/master</code> at session start &mdash; no detached-HEAD quirk today, no fix needed. This
-    dashboard file is tracked in git (not gitignored); committed and pushed this run alongside publishing via the
-    Artifact tool.
+    cover_letters/*.tex stay gitignored as personal data regardless). <strong>Quirk found and fixed this run:</strong>
+    the session's local <code>master</code> branch ref had not advanced past the 2026-12-08 commit; HEAD was detached
+    one commit ahead, at yesterday's (2026-12-09) commit, which <code>origin/master</code> already had (it had
+    pushed successfully yesterday despite the local ref lagging). Fast-forwarded local <code>master</code> to match
+    &mdash; no history lost, no force-push used. This dashboard file is tracked in git (not gitignored); committed
+    and pushed this run alongside publishing via the Artifact tool.
   </div>
 </section>
 
 <section class="block">
   <h2>Sources checked this run</h2>
   <div class="caveat">
-    Prior dashboard (fetched directly via the Artifact tool's own <code>read</code> action, full 1168-line file read
-    including the complete Run Log back to 2026-11-25) &middot; SimplifyJobs' main Summer2027 README (chars
-    0&ndash;100K of 781K &mdash; shallower than yesterday's 600K read, large remainder unread, flagged as a gap)
-    &middot; SimplifyJobs' README-Off-Season (chars 0&ndash;100K of 1.33M &mdash; still a large unread remainder)
-    &middot; speedyapply's 2027-AI-College-Jobs README (chars 0&ndash;100K of 271K) &middot; targeted/batched
-    WebSearch for all 20 watchlist companies (Capital One and NVIDIA individually; Amazon/Google/Apple/Meta/Microsoft
-    as one batch; Bloomberg/LinkedIn/TikTok/Citadel/Uber as another; Adobe/Salesforce/Oracle/Pinterest/Infosys as a
-    third; Databricks and OpenAI individually) plus a direct WebFetch of <code>www.anthropic.com/careers</code>
-    (succeeded) &middot; direct spot-checks of <code>www.databricks.com</code>, <code>openai.com</code>,
-    <code>www.amazon.jobs</code>, <code>job-boards.greenhouse.io</code>, <code>jobs.ashbyhq.com</code>, and
-    <code>www.workatastartup.com</code> (all ENOTFOUND, same pattern as every day since 2026-08-12) &middot;
-    independent WebSearch verification of 2 new startup leads' real/operating/funded status (Parspec, The American
-    Housing Corporation). Did not reach Wellfound, the VC-portfolio boards (General Catalyst, Menlo Ventures, Index
-    Ventures), or any Built In regional site this rotation &mdash; flagged as a gap for next time.
+    Prior dashboard (fetched directly via the Artifact tool's own <code>read</code> action, full 1211-line file read
+    including the complete Run Log) &middot; SimplifyJobs' main Summer2027 README (chars 0&ndash;100K of ~799K,
+    large remainder unread, flagged as a recurring gap) &middot; SimplifyJobs' README-Off-Season (chars 0&ndash;100K
+    of ~1.32M, still a large unread remainder) &middot; speedyapply's 2027-AI-College-Jobs README (chars 0&ndash;100K
+    of ~272K) &middot; fresh WebSearch for all 20 watchlist companies, individually or in small batches (Databricks,
+    OpenAI, Capital One each individually; Google/Apple/Anthropic/Meta/Bloomberg-LinkedIn-Citadel-Uber across
+    several queries; TikTok/Infosys and Adobe/Salesforce/Oracle/Pinterest as two more batches; Microsoft and NVIDIA
+    cross-checked via the aggregator README) plus a direct WebFetch of <code>www.anthropic.com/careers</code>
+    (succeeded) &middot; direct spot-checks of <code>www.databricks.com</code>, <code>job-boards.greenhouse.io</code>,
+    and <code>www.workatastartup.com</code> (all ENOTFOUND, same pattern as every day since 2026-08-12). Did not
+    reach Wellfound, the VC-portfolio boards (General Catalyst, Menlo Ventures, Index Ventures), or any Built In
+    regional site this rotation &mdash; flagged as a gap for next time. No startup lead found today needed
+    independent real/operating verification beyond a quick name-check (Goaly flagged as unverified rather than
+    chased down this run).
   </div>
 </section>
 
 <section class="block">
   <h2>Run Log</h2>
+  <div class="log-entry">
+    <span class="log-date">2026-12-10</span>
+    <div class="log-body">0 new CVs (network still blocked, now 120 days straight; re-tested directly:
+    <code>raw.githubusercontent.com</code>, WebSearch, and <code>www.anthropic.com/careers</code> all worked;
+    <code>www.databricks.com</code>, <code>job-boards.greenhouse.io</code>, and <code>www.workatastartup.com</code>
+    all failed the same ENOTFOUND way). <strong>Git quirk found and fixed:</strong> local <code>master</code> branch
+    ref was stale (one commit behind yesterday's actual HEAD, which was detached); <code>origin/master</code> already
+    had yesterday's commit, so this was a local-ref-only issue, fixed via fast-forward with no history lost. 20/20
+    watchlist companies checked via fresh WebSearch/WebFetch this run (not just carried forward): no qualifying new
+    first-sighting cleared the live-verification bar. <strong>Correction:</strong> NVIDIA's "Agentic AI Engineer
+    Intern - Summer 2027" req, carried in Flagged since an earlier run as having "no degree marker shown," was found
+    via today's fresh aggregator read to now carry an explicit advanced-degree marker &mdash; moved to Exclusions.
+    Two more NVIDIA reqs found the same way were excluded on sight (Deep Learning Software Engineer Intern,
+    Toronto/Canada &mdash; non-US location; AI and Quant DevTech Engineering Intern &mdash; degree-gated). A
+    first-100K-character read of all three aggregator READMEs surfaced 14 new distinct US-based leads (Forward
+    Networks, Goaly, Lucid Motors' 4th distinct req, Roche, SambaNova's 4th distinct req, UntilLabs, Aireon, ICONIQ
+    Capital, Iridium Satellite Communications, Redapt, Samsung AI Research Center, Caterpillar, Motorola Solutions,
+    Smith+Nephew) and 2 new standalone exclusions (Samsung Research America's Memory and Personalization req,
+    degree-gated; Helcim, non-US/Calgary-only). Most other companies seen in today's README passes were already
+    carried in this dashboard from prior runs and not re-added. A startup-source pass
+    (<code>www.workatastartup.com</code>) was attempted but blocked, same as every recent run.</div>
+  </div>
   <div class="log-entry">
     <span class="log-date">2026-12-09</span>
     <div class="log-body">0 new CVs (network still blocked, now 119 days straight; re-tested directly:
@@ -1174,31 +1217,6 @@
     (stale from before the 2026-11-24 through 11-26 pushes, which had all succeeded) &mdash; investigated, confirmed
     via <code>git fetch</code> that origin already held all 3 commits, checked out <code>master</code> and
     fast-forwarded the branch ref to match; no data was at risk.</div>
-  </div>
-  <div class="log-entry">
-    <span class="log-date">2026-11-26</span>
-    <div class="log-body">0 new CVs (network still blocked, now 106 days straight; <code>raw.githubusercontent.com</code>
-    and <code>www.anthropic.com</code> fetched successfully directly; <code>jobs.ashbyhq.com</code>,
-    <code>www.databricks.com</code>, <code>openai.com</code>, and <code>www.amazon.jobs</code> all failed with the
-    session's domain-allowlist error this run). No LaTeX distribution present in this fresh container (checked via
-    <code>which</code>), moot since nothing was live-verifiable to build. 20/20 watchlist checked via targeted
-    WebSearch: a quiet day &mdash; every lead found matched the standing dedup/flagged list exactly, no new
-    first-sighting. Reconfirmed Databricks still has no US Summer 2027 SWE/ML Intern req (only EU "2027 Start" reqs
-    and the Winter-2027-only US req 8732364002), reconfirmed Capital One's Technology Internship Program exclusion
-    (grad-by-August-2028 cutoff vs. her May 2029 grad), and reconfirmed both Anthropic ("we don't currently offer
-    internships," its separate Fellows Program is a research residency, not a SWE/ML internship) and OpenAI (no
-    internship cycle; the "(2027)" req is a full-time early-career role) via direct fetch/WebSearch respectively. The
-    three leads carried from 2026-11-25 (Aerospace Corporation ML Engineer Undergrad Intern, Neros Technologies
-    Autonomy Intern, Manulife AI Summer Intern) remain unverified, not re-surfaced as new. A startup-source WebSearch
-    pass reached <code>workatastartup.com</code> and <code>wellfound.com</code> directly via the <code>site:</code>
-    operator for the first time in a while; results were sparse (mostly Summer 2026/2025 roles, one Summer 2027
-    Together AI SWE Intern req that's no longer accepting applications), nothing new or US-SWE-relevant. README
-    coverage remained partial and, notably, re-read the same chars 0&ndash;100K range of all three aggregator docs
-    already covered in prior runs without reaching new content &mdash; flagged explicitly so a future run reads
-    further in. Found local <code>master</code> detached, 2 commits behind <code>origin/master</code> at session
-    start (both of yesterday's pushes had succeeded, only the local ref was stale) &mdash; investigated, confirmed
-    via <code>git fetch</code> that origin already held both commits, checked out <code>master</code> and
-    fast-forwarded to match; no data was at risk.</div>
   </div>
 </section>
 
